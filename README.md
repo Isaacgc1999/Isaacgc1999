@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨‍💻 I’m currently working on [To-do List App](https://github.com/Isaacgc1999/todo_list_app)<br><br>📖 I’m currently learning React, Typescript, Tailwind and others...<br><br>💼 I’m looking for Any project that can upgrade my skillset<br><br>👨‍💻 All of my projects are available at https://github.com/Isaacgc1999<br><br>💬 Ask me about Angular, UX, BEM, SCSS or HTML<br><br>📫 How to reach me isaactraba@gmail.com<br><br>📄 Know about my experiences https://www.linkedin.com/in/isaac-gc<br><br>⚡ Fun fact I am a very open person who loves to interact with others.
+👨‍💻 I’m currently working on [Capitole's Frontend Community](https://github.com/Isaacgc1999/Frontend-Community-Capitole)<br><br>📖 I’m currently learning SDD, Tailwind and others...<br><br>💼 I’m looking for Any project that can upgrade my skillset<br><br>👨‍💻 All of my projects are available at https://github.com/Isaacgc1999<br><br>💬 Ask me about Angular, UX, BEM, SCSS or HTML<br><br>📫 How to reach me isaactraba@gmail.com<br><br>📄 Know about my experiences https://www.linkedin.com/in/isaac-gc
 
 
 ## 🌐 Socials:
